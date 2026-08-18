@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume AI Copilot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div>
+        <div class="eyebrow">Editor's desk</div>
+        <h1>Resume AI Copilot</h1>
+      </div>
+      <div class="tag">JD analysis · ATS score · skill gap · recruiter sim</div>
+    </header>
+
+    <div class="grid-2">
+      <div class="field">
+        <label for="resume">Your resume</label>
+        <textarea id="resume" placeholder="Paste your resume text here..."></textarea>
+      </div>
+      <div class="field">
+        <label for="jd">Job description</label>
+        <textarea id="jd" placeholder="Paste the job posting here..."></textarea>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="analyzeBtn">Analyze fit</button>
+      <button id="recruiterBtn" class="secondary">Run recruiter simulation</button>
+      <span id="status" class="status"></span>
+    </div>
+
+    <div id="tabs" class="tabs hidden">
+      <button class="tab-btn active" data-tab="analysis">Analysis</button>
+      <button class="tab-btn" data-tab="recruiter">Recruiter Simulation</button>
+    </div>
+
+    <section id="analysisPanel" class="panel hidden"></section>
+    <section id="recruiterPanel" class="panel hidden"></section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
